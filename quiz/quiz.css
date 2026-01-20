@@ -1,0 +1,290 @@
+/* body{
+    background-image: url("../assets/photos/TriviaB.png");
+    height: 100vh; 
+    background-color: black;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    
+} 
+
+/* html, body {
+   
+  
+    
+  }
+
+*/
+
+body {
+  
+    background-color: black;
+    /* linear-gradient(to bottom, #2C92A7,  #DEF6FB); */
+
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #2C92A7,  #DEF6FB);
+    display: flex;
+    flex-direction:  column;
+    align-items: center;
+  }
+
+  nav{
+    display: flex;
+    padding: 1em 1em;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3rem;
+
+}
+
+
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    margin: 0;
+    background-color: #66B5C6;
+    padding:20px 80px ;
+    border-radius:999px;
+
+
+  }
+
+  .nav-links a {
+    text-decoration: none;
+    color: white;
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    font-size: 20pt;
+  }
+
+  .nav-links a:hover{
+    text-decoration: underline;
+  }
+
+
+  .game-wrapper {
+    flex: 1; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+
+  .game {
+
+    overflow: hidden;
+    position: relative;
+    display: inline-block;
+  
+
+
+    
+  }
+
+  .bg{
+    display: block;
+    max-width: 100%;
+    height: auto;
+   
+
+  }
+
+  .img {
+    position: absolute;
+    z-index: 5;
+    image-rendering: pixelated;
+
+  }  
+
+
+
+
+.cloud-1 {
+    
+    top: 80px;
+    left: 560pt;             
+    animation: cloud-move 35s linear infinite;
+}
+
+
+.cloud-2 {
+    top: 80px;
+    left: 400px;
+    animation: cloud-move 45s linear infinite;
+}
+
+.cloud-3 {
+    top: 60px;
+    left: 50px;
+    animation: cloud-move 30s linear infinite;
+}
+
+
+
+/* Moving animation code from : https://codepen.io/Mark_Bowley/pen/LYZEBq */
+@keyframes cloud-move{
+    0% {
+        margin-left: -1000px;
+    }
+
+    100%{
+        margin-left:100%;
+    }
+}
+
+
+
+.car-blue {
+    bottom: 270px;             
+    left: 70px;
+    animation: car-right 10s linear infinite;
+}
+
+.car-red {
+    bottom: 180px;
+    left: 570px;
+    transform: scaleX(-1);     
+    animation: car-left 8s linear infinite;
+}
+
+
+
+@keyframes car-right {
+    0% {
+        margin-left: -1000px;
+    }
+
+    100%{
+        margin-left:100%;
+    }
+}
+
+
+
+@keyframes car-left {
+    0% {
+        margin-left: 100%;
+    }
+
+    100%{
+        margin-left:-1000px;
+    }
+}
+
+
+.title{
+
+    top: 170px;
+    left: 200px;
+
+
+}
+
+.start-btn {
+  position: absolute;
+  top: 540px;
+  left: 228px;
+  z-index: 6; 
+}
+
+#HTP-btn{
+
+
+    top: 440px;
+    left: 228px;
+
+}
+
+/* Overlay styles for instructions or additional info (How to play)*/
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  display: none; /* hidden by default */
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Overlay background */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,255,255,0.2); /* translucent cyan glow */
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.overlay.show {
+  display: flex;
+}
+
+/* STYLES FOR THE HOW TO PLAY OVERLAY */
+/* Overlay background */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,255,255,0.15); /* softer cyan glow */
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.overlay.show {
+  display: flex;
+}
+
+/* Pixel-inspired content box */
+.overlay-content {
+  background: #b2f5f5; /* light cyan background */
+  padding: 1.5rem;
+  border: 3px solid #333; /* thinner, softer border */
+  border-radius: 4px;     /* slight rounding for less harshness */
+  text-align: center;
+  max-width: 480px;
+  width: 80%;
+  font-family: 'Press Start 2P', cursive;
+  color: #222;
+  box-shadow: 4px 4px 0 rgba(0,0,0,0.3); /* softer shadow */
+}
+
+/* Headings */
+.overlay-content h2 {
+  margin-bottom: 1rem;
+  font-size: 16px;
+  text-transform: uppercase;
+}
+
+/* Buttons */
+.overlay-content button {
+  margin: 0.5rem;
+  padding: 0.8rem 1.4rem;
+  font-size: 12px;
+  font-family: 'Press Start 2P', cursive;
+  background: #222;
+  color: #b2f5f5;
+  border: 2px solid #b2f5f5;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.overlay-content button:hover {
+  background: #b2f5f5;
+  color: #222;
+}
+

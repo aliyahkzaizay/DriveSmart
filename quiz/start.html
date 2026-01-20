@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="description" content="Trivia page for DriveSmart.">
+    <link rel="icon" href="../assets/photos/Icon.png" type="image/png">
+
+    <link rel="stylesheet" href="quiz.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Press+Start+2P&display=swap" rel="stylesheet">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <title>DriveSmart - Trivia</title>
+</head>
+<body>
+
+    <nav>
+        <a href="../home.html" class="logo">
+            <img src="../assets/photos/DScar.png" alt="DriveSmart logo">
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="../home.html">Home</a></li>
+            <li><a href="../insights/insights.html">Insights</a></li>
+            <li><a href="start.html">Trivia</a></li>
+            <li><a href="../contact/contact.html">Feedback</a></li>
+        </ul>
+    </nav>
+
+
+    <main class ="game-wrapper">
+
+        <div class="game">
+
+            <img src="../assets/photos/City.png" class="bg" alt="Background">
+
+            <!-- clouds -->
+            <img src="../assets/photos/cloud.png"  class="img cloud cloud-1" alt="Cloud">
+            <img src="../assets/photos/cloud1.png" class="img cloud cloud-2" alt="Cloud">
+            <img src="../assets/photos/cloud2.png" class="img cloud cloud-3" alt="Cloud">
+
+            <!-- cars -->
+            <img src="../assets/photos/carb.png" class="img car car-blue" alt="Blue car">
+            <img src="../assets/photos/car.png"  class="img car car-red"  alt="Red car">
+
+            <!-- title  -->
+            <img src="../assets/photos/title.png" class="img title" id="title-sign" alt="Trivia Title">
+
+            <!-- button -->
+
+            <a href="questions.html" class="start-btn">
+                <img src="../assets/photos/Start Buttion.png" alt="Start button">
+            </a>
+
+            <!-- <img src="../assets/photos/Start Buttion.png" class="img menu-btn" id="start-btn" alt="Start button"> -->
+            <img src="../assets/photos/HTP Button.png"   class="img menu-btn" id="HTP-btn"   alt="HTP button">
+        </div>
+    </main>
+    <!-- OVERLAY IS FOR HOW TO PLAY BUTTON: DISPLAYS HOW TO PLAY (NOT A SEPARATE PAGE) -->
+    <div id="overlay" class="overlay">
+      <div class="overlay-content">
+        <h2>How to Play</h2>
+        <p>
+            Welcome to DriveSmart Trivia! Test your driving knowledge with our quiz! Pick a trip and learn the
+            real-life obstacles and locations you will past while driving. Going from New York City to Albany? Learn
+            about the I-87 N route and the rules of the road along the way. Ready to hit the road?
+        </p>
+        <!-- <button id="start-game-btn">Start Game</button> -->
+        <button id="close-overlay-btn">Close</button>
+      </div>
+    </div>
+    
+
+    <audio id="click-sound" src="../assets/photos/click1.mp3" preload="auto"></audio>
+    <audio id="game-music"  src="../assets/photos/tune.mp3"   loop preload="auto"></audio>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

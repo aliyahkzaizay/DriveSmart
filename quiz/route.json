@@ -1,0 +1,229 @@
+{
+  "route": [
+    {
+      "id": 0,
+      "state": "Delaware",
+      "highway": "I-95",
+      "city": "Wilmington",
+      "question_count": "6",
+      "questions": [
+        {
+          "questionNumber": 1,
+          "question": "You are driving at 55 mph on I-95 in Delaware. You see a sign that says the speed limit is 45 mph. However, you're unsure whether or not the sign applies to you What should you do?",
+          "options": [
+            "Maintain your speed until traffic slows",
+            "Gradually reduce speed to 45 mph",
+            "Brake immediately to 45 mph",
+            "Ignore the sign if traffic is moving faster"
+          ],
+          "answer": 1
+        },
+        {
+          "questionNumber": 2,
+          "question": "In Wilmington, you approach a pedestrian crosswalk with people waiting to cross. They start walking accross the crosswalk even though it is your green light. What is the correct action?",
+          "options": [
+            "Stop and allow pedestrians to cross",
+            "Slow down but continue driving",
+            "Honk to warn pedestrians",
+            "Proceed if no one has stepped into the road yet"
+          ],
+          "answer": 0
+        },
+        {
+          "questionNumber": 3,
+          "question": "While driving on I-95 at night, what is the safest habit to help you spot hazards early?",
+          "options": [
+            "Use high beams at all times",
+            "Scan ahead and adjust speed to visibility",
+            "Follow closely behind another vehicle",
+            "Drive faster to reduce travel time"
+          ],
+          "answer": 1
+        },
+        {
+          "questionNumber": 4,
+          "question": "You encounter sudden heavy rain on I-95. You're at a part of the road with frequent turns and bumpy terrain. What should you do first?",
+          "options": [
+            "Speed up to pass traffic",
+            "Turn on hazard lights and stop immediately",
+            "Reduce speed and increase following distance",
+            "Use high beams to increase visibility"
+          ],
+          "answer": 2
+        },
+        {
+          "questionNumber": 5,
+          "question": "You are merging onto a busy part of the I-95 from an on-ramp. What is the correct action?",
+          "options": [
+            "Stop at the end of the ramp",
+            "Match the speed of traffic and merge safely",
+            "Force your way into the lane",
+            "Merge at any speed because traffic must slow down"
+          ],
+          "answer": 1
+        },
+        {
+          "questionNumber": 6,
+          "question": "You are approaching a yellow light in Wilmington. You believe that if you speed up, you can make it past the yellow light before it turns red. What is the safest action?",
+          "options": [
+            "Accelerate to cross before it turns red",
+            "Slow down and prepare to stop safely",
+            "Brake aggressively to stop instantly",
+            "Ignore it and continue normally"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "state": "New Jersey",
+      "highway": "I-295",
+      "city": "Camden",
+      "question_count": "6",
+      "questions": [
+        {
+          "questionNumber": 1,
+          "question": "On I-295 near Camden, traffic is merging from the right. What is the safest action?",
+          "options": [
+            "Speed up to block the merging car",
+            "Move to the left lane if safe",
+            "Honk to warn the merging driver",
+            "Maintain speed and force them to yield"
+          ],
+          "answer": 1
+        },
+        {
+          "questionNumber": 2,
+          "question": "At a traffic light in Camden, you want to turn right on red. What must you do first?",
+          "options": [
+            "Turn immediately if no cars are coming",
+            "Stop completely and check for signs prohibiting it",
+            "Only slow down before turning",
+            "Honk to alert pedestrians"
+          ],
+          "answer": 1
+        },
+        {
+          "questionNumber": 3,
+          "question": "While driving on I-295 in heavy rain, your car begins to hydroplane. What should you do?",
+          "options": [
+            "Brake hard to regain traction",
+            "Steer in the direction you want to go and ease off the gas",
+            "Turn the wheel sharply to correct",
+            "Accelerate to push through the water"
+          ],
+          "answer": 1
+        },
+        {
+          "questionNumber": 4,
+          "question": "You are approaching a left turn with a flashing yellow arrow in Camden. What does this mean?",
+          "options": [
+            "You have a protected left turn",
+            "Left turns are forbidden",
+            "You may turn left but must yield to oncoming traffic",
+            "The signal is malfunctioning"
+          ],
+          "answer": 2
+        },
+        {
+          "questionNumber": 5,
+          "question": "A car ahead suddenly brakes on I-295. What should you do?",
+          "options": [
+            "Brake hard and steer left immediately",
+            "Maintain speed and change lanes quickly",
+            "Increase following distance and brake smoothly",
+            "Honk repeatedly to warn them"
+          ],
+          "answer": 2
+        },
+        {
+          "questionNumber": 6,
+          "question": "In a Camden neighborhood, you see a cyclist signaling a left turn. What should you do?",
+          "options": [
+            "Pass them quickly before they turn",
+            "Move into the oncoming lane",
+            "Slow down and allow them space to turn",
+            "Honk to make them speed up"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "state": "Pennsylvania",
+      "highway": "I-76",
+      "city": "Philadelphia",
+      "question_count": "6",
+      "questions": [
+        {
+          "questionNumber": 1,
+          "question": "While driving on I-76 in Philadelphia, you see a school bus with flashing red lights. However, you don't see kids exiting the bus. What must you do?",
+          "options": [
+            "Slow down but continue driving",
+            "Stop only if children are crossing",
+            "Stop completely until the lights stop flashing",
+            "Pass carefully if no children are visible"
+          ],
+          "answer": 2
+        },
+        {
+          "questionNumber": 2,
+          "question": "A driver is tailgating you aggressively on I-76. You are already driving 65 miles per hour which is above the speed limit. There are cars ahead of you but no cars to your left and right. What is the safest response?",
+          "options": [
+            "Brake hard to warn them",
+            "Speed up to escape",
+            "Change lanes when safe and let them pass",
+            "Ignore them and maintain speed"
+          ],
+          "answer": 2
+        },
+        {
+          "questionNumber": 3,
+          "question": "In downtown Philadelphia, you approach a flashing yellow light. What should you do?",
+          "options": [
+            "Stop fully before entering",
+            "Proceed with caution and prepare to yield",
+            "Accelerate to pass quickly",
+            "Ignore it if cross traffic is slow"
+          ],
+          "answer": 1
+        },
+        {
+          "questionNumber": 4,
+          "question": "You are at a 4-way stop in a Philadelphia neighborhood. You and a car to your right arrive at the same time. Who goes first?",
+          "options": [
+            "You go first",
+            "The car on your right goes first",
+            "Both go at the same time",
+            "Whoever moves fastest goes first"
+          ],
+          "answer": 1
+        },
+        {
+          "questionNumber": 5,
+          "question": "Driving on I-76, traffic suddenly slows in your lane. What is the safest habit?",
+          "options": [
+            "Tailgate to prevent cars from merging",
+            "Increase following distance and scan ahead",
+            "Switch lanes repeatedly",
+            "Accelerate to clear slow traffic"
+          ],
+          "answer": 1
+        },
+        {
+          "questionNumber": 6,
+          "question": "During winter conditions in Philadelphia, what should you do when approaching an icy bridge?",
+          "options": [
+            "Brake hard before entering the bridge",
+            "Accelerate to pass quickly",
+            "Slow down and avoid sudden steering or braking",
+            "Turn off headlights to reduce glare"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="description" content="Trivia page for DriveSmart.">
+    <link rel="icon" href="../assets/photos/Icon.png" type="image/png">
+
+    <link rel="stylesheet" href="questions.css">
+    <link rel="stylesheet" href="quiz.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Press+Start+2P&display=swap"
+        rel="stylesheet">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <title>DriveSmart - Trivia</title>
+</head>
+
+<body>
+
+    <nav>
+        <a href="../home.html" class="logo">
+            <img src="../assets/photos/DScar.png" alt="DriveSmart logo">
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="../home.html">Home</a></li>
+            <li><a href="../insights/insights.html">Insights</a></li>
+            <li><a href="start.html">Trivia</a></li>
+            <li><a href="../contact/contact.html">Feedback</a></li>
+        </ul>
+    </nav>
+
+
+    <main class="game-wrapper">
+
+        <div class="game">
+
+            <img src="../assets/photos/City.png" class="bg" alt="Background">
+
+            <!-- clouds -->
+            <img src="../assets/photos/cloud.png" class="img cloud cloud-1" alt="Cloud">
+            <img src="../assets/photos/cloud1.png" class="img cloud cloud-2" alt="Cloud">
+            <img src="../assets/photos/cloud2.png" class="img cloud cloud-3" alt="Cloud">
+
+            <!-- cars -->
+            <img src="../assets/photos/carb.png" class="img car car-blue" alt="Blue car">
+            <img src="../assets/photos/car.png" class="img car car-red" alt="Red car">
+
+            <!-- quiz -->
+            <div id="quiz-app">
+                <div id="quiz-header">
+                    <h2 id="question-title"></h2>
+                    <div id="question-meta"></div>
+                </div>
+
+                <div id="options-grid"></div>
+
+                <div id="feedback" class="hidden">
+                    <p id="feedback-text"></p>
+                    <p id="explanation-text"></p>
+                    <button id="next-btn">Next</button>
+                </div>
+
+                <div id="results" class="hidden">
+                    <h3>Results</h3>
+                    <p id="results-summary"></p>
+                    <p id="results-percentage"></p>
+                    <button id="restart-btn">Restart</button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+
+    <audio id="click-sound" src="../assets/photos/click1.mp3" preload="auto"></audio>
+    <audio id="game-music" src="../assets/photos/tune.mp3" loop preload="auto"></audio>
+
+
+    <script src="questions.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,339 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    min-height:100vh;
+}
+
+
+body{
+    background: linear-gradient(to bottom, #2C92A7,  #DEF6FB);
+    display: flex;
+    flex-direction: column;
+}
+
+.page{
+
+    margin: 0 auto;
+   
+    max-width: 1500px;
+
+    flex: 1; /*for footer*/
+   
+
+}
+
+nav{
+    display: flex;
+    padding: 1em 1em;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3rem;
+
+}
+
+
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    margin: 0;
+    background-color: #66B5C6;
+    padding:20px 80px ;
+    border-radius:999px;
+
+
+  }
+
+  .nav-links a {
+    text-decoration: none;
+    color: white;
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    font-size: 20pt;
+  }
+
+  .nav-links a:hover{
+    text-decoration: underline;
+  }
+
+.title-container{
+
+    
+    margin-top:28px;
+    border:3px solid #fff;
+    border-radius:14px;
+    padding:42px 20px;
+    text-align:center;
+    justify-content: center;
+    align-items: center;
+  
+    background:rgba(255,255,255,0.06)
+
+
+  }
+
+.title-container h1{font-family:"Press Start 2P",monospace;font-size:40px;margin:0 0 14px}
+
+.title-container p
+{
+    margin:0 0 26px;
+    font-size: 20pt;
+    font-family: "Inter", sans-serif;
+
+}
+
+.title-container .title-buttons-ctnr{
+    display:flex;
+    gap:22px;
+    justify-content:center;
+    flex-wrap:wrap
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 18px;
+    border-radius:12px;
+    background:#fff;
+    color:#0b3142;
+    border:2px solid #e6f3f7;
+    font-weight:700;
+    text-decoration:none;
+    font-family: "Inter", sans-serif;
+
+  }
+
+  .btn:hover{
+    background-color: #2F93A8;
+    color: white;
+
+
+  }
+
+.middle-container{
+    font-family: "Inter", sans-serif;
+    margin:42px 0 8px;
+    text-align:center;
+    color:#2c6e80;
+    font-weight:800;
+    font-size:32px;
+    letter-spacing:.4px;
+}
+
+
+.card-header{
+    height:54px;
+    border-radius:12px 12px 0 0;
+    font-weight:800;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.section-container{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    font-family: "Inter", sans-serif;
+
+
+    gap:28px;
+    
+    margin-top:36px
+    
+
+}
+
+.card{
+    background: white;
+    border-radius:18px;
+    padding:24px 26px 28px;
+
+  }
+
+  .rule{height:3px;background:#cfe7ef;border-radius:2px;margin:10px 0 14px}
+
+
+.card-body{padding-top:16px}
+
+.card-green .card-header{background:#7ae9c2}
+.card-yellow .card-header{background:#f7f586}
+.card-red .card-header{background:#ff7f50}
+
+.bottom-container{
+    background: white;
+    
+    border:3px dashed #2C92A7;
+
+    
+    border-radius:20px;
+
+    display:flex;justify-content:space-between;align-items:center;
+
+
+    margin: 20px;
+
+
+
+    padding: 10px;
+
+
+}
+
+
+.bottom-container h2, p{
+    font-family: "Inter", sans-serif;
+
+}
+
+.play-button{
+
+    font-family:"Press Start 2P",monospace;
+    text-decoration: none;
+
+    background-color: #2F93A8;
+    color: white;
+    border: 3px solid black;
+   
+    border-radius: 12px;
+    padding: 10px;
+    
+}
+
+footer {
+    bottom: 0;
+    left: 0;
+    width: 100%;
+  }
+
+
+.foot{
+
+    background: #E2F7FB;
+    border: 1px solid #2c6e80;
+
+    height: 50px;
+
+    padding-left: 1em;
+
+    font-size: large;
+
+
+
+}
+
+
+.insights-page .header{
+
+  font-family:"Press Start 2P",monospace;
+  font-size: xx-large;
+  margin-left: 20px;
+
+
+}
+
+.insights-page .header .p{
+
+  font-family: "Inter", sans-serif;
+
+
+}
+
+.insights-page main {
+
+  margin-top: 40px
+}
+
+
+
+.insights-page .btn{
+
+  background: #2F93A8;
+  color: white;
+
+}
+
+
+.insights-page .btn:hover {
+  background: #185759;   
+}
+
+
+
+.page-sections {
+
+  padding: 2rem 1rem;
+}
+
+/* Each section is a page scroll */
+.info-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 4rem;
+ 
+
+}
+
+/* White content card */
+.info-card {
+
+  width: min(900px, 100%);  /*Maximum width = 900px, Minimum width = full width of the screen*/
+  background: white;
+  border-radius: 26px;
+  padding: 2.5rem 2rem;
+}
+
+
+.info-title {
+  font-family: "Press Start 2P", system-ui, sans-serif;
+  font-size: 30px;
+  margin-bottom: 1rem;
+  letter-spacing: 1px;
+}
+
+.info-subtitle {
+  font-family: "Inter", sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #0b6f4a;
+}
+
+/* Divider */
+.info-divider {
+  border: none;
+  border-top: 3px solid #1696b8;
+  margin-bottom: 1.75rem;
+}
+
+/* Body layout: text left, image right */
+.info-body {
+  display: grid;
+  
+  grid-template-columns: 2fr 1.3fr;  /*makes 2 columns (first section wider than the other)*/
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.info-text p {
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+/* picture box */
+.info-media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Border wraps around image rather than box */
+.info-image {
+  max-width: 100%;
+  height: auto;
+  border: 2px dashed #b5b5b5;
+  border-radius: 18px; 
+}
