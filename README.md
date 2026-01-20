@@ -1,6 +1,5 @@
-# intro_team12_F25
 
-## DriveSmart: Safe Driving Trivia Web App
+# DriveSmart: Safe Driving Trivia Web App
 
 
 
